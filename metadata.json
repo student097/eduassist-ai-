@@ -1,0 +1,6 @@
+{
+  "name": "EduAssist AI",
+  "description": "EduAssist AI — Your Intelligent University Learning Companion powered by Python Streamlit and n8n Cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
